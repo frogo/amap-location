@@ -1,0 +1,74 @@
+{
+  "name": "@smart-city-platform/amap-location",
+  "version": "1.1.0",
+  "description": "A Vue 3 component library for Amap (高德地图) location selection and address picker",
+  "type": "module",
+  "main": "dist/my-lib.umd.js",
+  "module": "dist/my-lib.es.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --mode lib",
+    "build:demo": "vite build --mode demo",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@element-plus/icons-vue": "^2.0.0",
+    "element-plus": "^2.0.0",
+    "vue": "^3.0.0"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@smart-city-platform/amap-location": "^1.1.0",
+    "@types/marked": "^6.0.0",
+    "element-plus": "^2.9.10",
+    "less": "^4.3.0",
+    "marked": "^15.0.12",
+    "vant": "^4.9.21",
+    "vue": "^3.5.13",
+    "vue-router": "4"
+  },
+  "devDependencies": {
+    "@amap/amap-jsapi-loader": "^1.0.1",
+    "@types/node": "^22.15.17",
+    "@unocss/preset-attributify": "^66.1.1",
+    "@unocss/preset-icons": "^66.1.1",
+    "@unocss/preset-uno": "^66.1.1",
+    "@unocss/reset": "^66.1.1",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "@vue/tsconfig": "^0.7.0",
+    "terser": "^5.39.0",
+    "typescript": "~5.8.3",
+    "unocss": "^66.1.1",
+    "vite": "^6.3.5",
+    "vue-tsc": "^2.2.8"
+  },
+  "keywords": [
+    "vue3",
+    "typescript",
+    "amap",
+    "高德地图",
+    "location",
+    "address-picker",
+    "component"
+  ],
+  "author": "frogo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frogo/amap-location.git"
+  },
+  "bugs": {
+    "url": "https://github.com/frogo/amap-location/issues"
+  },
+  "homepage": "https://github.com/frogo/amap-location#readme",
+  "publishConfig": {
+    "registry": "https://depend.iflytek.com/artifactory/api/npm/npm-repo/",
+    "access": "public"
+  },
+  "changelog": {}
+}
